@@ -1,0 +1,8 @@
+# Security overrides for test and lint tooling whose own ranges still allow
+# vulnerable versions. Remove one when its parent package requires the fix.
+overrides:
+  cross-spawn: ^7.1.2
+  glob: ^15.0.10
+  minimatch: ^11.0.22
+  ts-node>diff: ^4.0.4
+  semver@7: ^7.8.6
