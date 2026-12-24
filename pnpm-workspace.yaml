@@ -1,0 +1,10 @@
+# esbuild works without its install script; newer pnpm versions fail unless
+# this is stated.
+allowBuilds:
+  esbuild: false
+
+# Security overrides for test tooling whose own ranges still allow vulnerable
+# versions. Remove one when its parent package requires the fix.
+overrides:
+  glob@13: ^15.0.10
+  minimatch@10: ^11.0.22
