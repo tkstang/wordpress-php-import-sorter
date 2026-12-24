@@ -19,6 +19,7 @@
     "onLanguage:php"
   ],
   "main": "./dist/extension.js",
+  "packageManager": "pnpm@10.34.10",
   "contributes": {
     "commands": [
       {
